@@ -9,6 +9,7 @@
 - Dizi ekranı: sezon seçimi ve küçük resimli bölüm kartları.
 - Telefon ve tablet desteği: Android TV ile aynı APK; dokunmatik uyumlu arayüz, güvenli alan yönetimi, döndürmeye dayanıklı tam ekran oynatıcı, uyarlanabilir ikon.
 - Android TV'de kumanda odağı, CH+/CH− hızlı kanal geçişi ve yeni TV banner'ı.
+- Windows masaüstü: `PixelTV-Setup.msi` yayımlandı (VLC gerekli); hesap merkezi, katalog, arama, dizi ekranı, VLC oynatıcı ve aynı Releases kanalından doğrulamalı otomatik güncelleme. MSI, ücretsiz kendi kendine imzalı `CN=PixelTV` sertifikasıyla imzalanmıştır ([sertifika](assets/PixelTV-codesign.cer)); Windows SmartScreen uyarısı gösterebilir.
 - 0.4.1'den uygulama içi güncelleme: hesaplar ve izleme geçmişi korunur.
 - İndir: https://github.com/SaintPixelW/PixelTV/releases/download/android-7/PixelTV.apk
 - SHA-256: `a6a506dd291e6b268d365f54da2443655ee1b76aeb86b4e3df7c8ae741bf7f48`
