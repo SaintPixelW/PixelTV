@@ -1,12 +1,17 @@
 # Sürüm notları
 
-## Yakında — PixelTV 0.6.0
+## 0.6.0 — Android TV, telefon ve tablet (28 Aralık 2026)
 
-- Yenilenen PixelTV kimliği: piksel-oynat işareti, nane–iris paleti, Space Grotesk + Manrope.
-- Hesap merkezi, iki sütunlu giriş ekranı, kategori öncelikli katalog ve öne çıkanlar.
-- Tüm katalogda anlık arama, “İzlemeye devam et” şeridi ve dizi bölüm ekranı.
-- Telefon ve tablet desteği: Android TV ile aynı APK; dokunmatik dostu düzen ve uyarlanabilir ikon.
-- Windows masaüstü uygulaması: VLC destekli oynatıcı, koyu PixelTV arayüzü ve hesap merkezi.
+- Kararlı dağıtım: `android-7`, dosya: `PixelTV.apk` (3.070.418 bayt).
+- Tamamen yenilenen PixelTV kimliği: özgün piksel-oynat işareti, nane–iris paleti, Space Grotesk + Manrope yazı tipleri.
+- Hesap merkezi ve iki sütunlu giriş; hesap ekleme, yönetme ve kaldırma.
+- Yeni katalog: kategori öncelikli gezinme, öne çıkanlar kartı, “İzlemeye devam et” şeridi, tüm katalogda anlık Türkçe arama.
+- Dizi ekranı: sezon seçimi ve küçük resimli bölüm kartları.
+- Telefon ve tablet desteği: Android TV ile aynı APK; dokunmatik uyumlu arayüz, güvenli alan yönetimi, döndürmeye dayanıklı tam ekran oynatıcı, uyarlanabilir ikon.
+- Android TV'de kumanda odağı, CH+/CH− hızlı kanal geçişi ve yeni TV banner'ı.
+- 0.4.1'den uygulama içi güncelleme: hesaplar ve izleme geçmişi korunur.
+- İndir: https://github.com/SaintPixelW/PixelTV/releases/download/android-7/PixelTV.apk
+- SHA-256: `a6a506dd291e6b268d365f54da2443655ee1b76aeb86b4e3df7c8ae741bf7f48`
 
 ## 0.4.1 — Android TV (23 Aralık 2026)
 
