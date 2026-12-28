@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android%20TV-0.6.1%20yay%C4%B1nda-101728?style=flat-square" alt="Android TV 0.6.1">
-  <img src="https://img.shields.io/badge/Telefon%20%2F%20Tablet-0.6.1%20yay%C4%B1nda-101728?style=flat-square" alt="Telefon / Tablet 0.6.1">
-  <img src="https://img.shields.io/badge/Windows-0.6.1%20yay%C4%B1nda-101728?style=flat-square" alt="Windows 0.6.1">
+  <img src="https://img.shields.io/badge/Android%20TV-0.7.0%20yay%C4%B1nda-101728?style=flat-square" alt="Android TV 0.7.0">
+  <img src="https://img.shields.io/badge/Telefon%20%2F%20Tablet-0.7.0%20yay%C4%B1nda-101728?style=flat-square" alt="Telefon / Tablet 0.7.0">
+  <img src="https://img.shields.io/badge/Windows-0.7.0%20yay%C4%B1nda-101728?style=flat-square" alt="Windows 0.7.0">
 </p>
 
 ---
@@ -41,13 +41,15 @@ PixelTV, Xtream hesabındaki içerikleri modern ve sade bir arayüzde izlemeni s
 - **Android TV, telefon ve tablet:** Tek APK; TV'de kumanda odağı, telefon ve tablette dokunmatik uyumlu düzen, döndürme desteği ve uyarlanabilir ikon.
 - **Birden çok hesap:** Her hesabın kendi kataloğu ve izleme geçmişi olur; dilediğin an hesap değiştir.
 - **Uygulama içi güvenli güncelleme:** Yeni sürümler uygulamanın içinden indirilir; imza ve dosya bütünlüğü doğrulanır.
+- **Türkçe / English dil desteği:** Sistem diline göre otomatik dil seçimi ve hesap merkezinde anında TR / EN geçişi.
+- **Gönüllü Solana desteği:** PixelTV ücretsiz ve reklamsız kalır; isteyenler QR kod veya adres kopyalayarak Solana ile geliştirmeye destek olabilir.
 - **Cihazında şifreli hesaplar:** Hesap bilgileri cihazın güvenli deposunda şifrelenerek saklanır; PixelTV sunucusuna gönderilmez.
 
 ---
 
 ## Windows'ta PixelTV
 
-Masaüstü deneyimi yeni PixelTV kimliğiyle hazır: hesap merkezi, kategori öncelikli katalog, anlık arama, dizi bölümleri ve VLC destekli oynatıcı. Windows sürümü **0.6.1** olarak yayımlandı; oynatma için bilgisayarda VLC (VideoLAN) kurulu olmalıdır.
+Masaüstü deneyimi yeni PixelTV kimliğiyle hazır: hesap merkezi, kategori öncelikli katalog, anlık arama, dizi bölümleri ve VLC destekli oynatıcı. Windows sürümü **0.7.0** olarak yayımlandı; oynatma için bilgisayarda VLC (VideoLAN) kurulu olmalıdır.
 
 <p align="center">
   <a href="https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV-Setup.msi"><img src="https://img.shields.io/badge/%C4%B0ndir-PixelTV--Setup.msi-5CE9D0?style=for-the-badge&logo=windows&logoColor=04211D" alt="PixelTV-Setup.msi indir"></a>
@@ -80,9 +82,9 @@ Masaüstü deneyimi yeni PixelTV kimliğiyle hazır: hesap merkezi, kategori ön
 
 | Platform | Durum | Paket |
 | --- | --- | --- |
-| **Android TV** | 0.6.1 kararlı sürüm | [**PixelTV.apk**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) |
-| **Android telefon / tablet** | 0.6.1 kararlı sürüm — aynı APK | [**PixelTV.apk**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) |
-| **Windows** | 0.6.1 kararlı sürüm — VLC gerekli | [**PixelTV-Setup.msi**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV-Setup.msi) |
+| **Android TV** | 0.7.0 kararlı sürüm | [**PixelTV.apk**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) |
+| **Android telefon / tablet** | 0.7.0 kararlı sürüm — aynı APK | [**PixelTV.apk**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) |
+| **Windows** | 0.7.0 kararlı sürüm — VLC gerekli | [**PixelTV-Setup.msi**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV-Setup.msi) |
 
 ---
 
@@ -145,7 +147,7 @@ Hayır. Uygulamayı kaldırmadan güncellediğinde hesaplar ve izleme geçmişi 
 <details>
 <summary><strong>Hangi cihazlar destekleniyor?</strong></summary>
 
-PixelTV 0.6.1 Android TV, Android telefon ve tabletlerde aynı APK ile çalışır (Android 6.0 ve üzeri). Windows masaüstünde de kullanılabilir; Windows'ta video oynatma için VLC (VideoLAN) kurulu olmalıdır.
+PixelTV 0.7.0 Android TV, Android telefon ve tabletlerde aynı APK ile çalışır (Android 6.0 ve üzeri). Windows masaüstünde de kullanılabilir; Windows'ta video oynatma için VLC (VideoLAN) kurulu olmalıdır.
 </details>
 
 <details>
@@ -159,6 +161,22 @@ PixelTV, ücretsiz dağıtım için kendi kendine imzalı `CN=PixelTV` kod imzal
 
 Xtream hesap bilgileri cihazın güvenli şifreli deposunda tutulur; PixelTV sunucusuna gönderilmez. Katalog ve izleme geçmişi cihazında, hesap başına ayrı saklanır.
 </details>
+
+---
+
+## Bağış / Donate
+
+<p align="center">
+  <img src="assets/donate-solana-qr.png" alt="PixelTV Solana bağış QR kodu" width="240">
+</p>
+
+**Türkçe:** PixelTV ücretsizdir ve reklamsız geliştiriliyor. Beğendiyseniz, geliştirmeye destek olmak için Solana ile bağış yapabilirsiniz. Tamamen isteğe bağlıdır; tüm özellikler her zaman ücretsiz kalacaktır. Desteğiniz için teşekkürler!
+
+**English:** PixelTV is free and developed without ads. If you enjoy it, you can support its development with a Solana donation. It is completely optional, and all features will always remain free. Thank you for your support!
+
+Solana (SOL): `3ZQWQ4318ufQUPwzaScXfVXxhSsb8yrkaWubDrxWyLpp`
+
+Ayrıntılar: [DONATE.md](DONATE.md)
 
 ---
 
@@ -176,6 +194,7 @@ Ayrıntılar: [Yasal uyarı](LEGAL.md) · [Lisans](LICENSE.md) · [Üçüncü ta
 | --- | --- |
 | Sürümler ve doğrudan indirme | [Releases](https://github.com/SaintPixelW/PixelTV/releases) |
 | Sürüm geçmişi | [CHANGELOG.md](CHANGELOG.md) |
+| Bağış / Destek | [DONATE.md](DONATE.md) |
 | Yasal uyarı | [LEGAL.md](LEGAL.md) |
 | Lisans | [LICENSE.md](LICENSE.md) |
 | Üçüncü taraf yazı tipleri | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |

@@ -1,5 +1,14 @@
 # Sürüm notları
 
+## 0.7.0 — Türkçe / English ve Solana desteği (28 Aralık 2026)
+
+- Kararlı dağıtım: `android-9` (`versionCode=9`), dosyalar: `PixelTV.apk` (3.089.982 bayt), `PixelTV-Setup.msi` (70.488.064 bayt), `release.json`.
+- **Türkçe / English dil desteği:** Sistem diline göre otomatik dil (Türkçe cihazda Türkçe, diğerlerinde English); hesap merkezindeki **TR / EN** düğmesiyle anında geçiş, tüm ekranlar ve oynatıcı iki dilde.
+- **Gönüllü Solana bağışı:** Hesap merkezinde kalıcı **Bağış / Donate** düğmesi, QR kod, adres kopyalama ve isteğe bağlı, rahatsız etmeyen hatırlatma (2. açılıştan sonra en fazla 7 günde bir; kapatılabilir). PixelTV her zaman ücretsiz ve reklamsızdır.
+- Solana adresi: `3ZQWQ4318ufQUPwzaScXfVXxhSsb8yrkaWubDrxWyLpp`
+- Android APK SHA-256: `b37d562cc0c37dfe65d57024fff0acaeff0ffef269789fb750b46a3033c8a218`
+- Windows MSI SHA-256: `0ba33d209111281ac80c0202c5b7792c6f131fe9aac8f7d4b90363ea36a08eea`
+
 ## 0.6.1 — Android TV, telefon/tablet ve Windows (28 Aralık 2026)
 
 - Kararlı dağıtım: `android-8` (`versionCode=8`), dosyalar: `PixelTV.apk` (3.070.411 bayt), `PixelTV-Setup.msi` (70.426.624 bayt), `release.json`.
