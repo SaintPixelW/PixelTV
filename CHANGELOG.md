@@ -1,5 +1,14 @@
 # Sürüm notları
 
+## 0.6.1 — Android TV, telefon/tablet ve Windows (28 Aralık 2026)
+
+- Kararlı dağıtım: `android-8` (`versionCode=8`), dosyalar: `PixelTV.apk` (3.070.411 bayt), `PixelTV-Setup.msi` (70.426.624 bayt), `release.json`.
+- Windows otomatik güncelleme başlatıcısı düzeltildi: uygulama kapandıktan sonra MSI kurulumu güvenle başlatılır; boşluk içeren yollar ve imza durumu doğrulaması sağlamlaştırıldı. *(0.6.0 Windows kurulumları bir kerelik `PixelTV-Setup.msi` ile elle 0.6.1'e geçmelidir; 0.6.1'den sonraki güncellemeler otomatik çalışır.)*
+- Windows oynatıcıda VLC hata bildirimi ve yedek akış desteği; canlı yayın bitiş algısı düzeltildi.
+- Android: Eski/eksik geçmiş kaydı çökmesi önlendi; kompakt hesap düğmesine erişilebilirlik açıklaması eklendi.
+- Android APK SHA-256: `c2ea44bedd0e97dda4d54b8a7d034ff44578aa9601aa1797305aeaff52b0d9f7`
+- Windows MSI SHA-256: `8e318e3694589e91771da9ae2c182ee8a3bdeda1e051067b70abceedda48e41a` (imzalayan sertifika SHA-256 `608ac203a106f431f1c4158ff1da86029c28f850303255a2282b306fb03e36ae`)
+
 ## 0.6.0 — Android TV, telefon ve tablet (28 Aralık 2026)
 
 - Kararlı dağıtım: `android-7`, dosya: `PixelTV.apk` (3.070.418 bayt).

@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android%20TV-0.6.0%20yay%C4%B1nda-101728?style=flat-square" alt="Android TV 0.6.0">
-  <img src="https://img.shields.io/badge/Telefon%20%2F%20Tablet-0.6.0%20yay%C4%B1nda-101728?style=flat-square" alt="Telefon / Tablet 0.6.0">
-  <img src="https://img.shields.io/badge/Windows-0.6.0%20yay%C4%B1nda-101728?style=flat-square" alt="Windows 0.6.0">
+  <img src="https://img.shields.io/badge/Android%20TV-0.6.1%20yay%C4%B1nda-101728?style=flat-square" alt="Android TV 0.6.1">
+  <img src="https://img.shields.io/badge/Telefon%20%2F%20Tablet-0.6.1%20yay%C4%B1nda-101728?style=flat-square" alt="Telefon / Tablet 0.6.1">
+  <img src="https://img.shields.io/badge/Windows-0.6.1%20yay%C4%B1nda-101728?style=flat-square" alt="Windows 0.6.1">
 </p>
 
 ---
@@ -47,7 +47,7 @@ PixelTV, Xtream hesabındaki içerikleri modern ve sade bir arayüzde izlemeni s
 
 ## Windows'ta PixelTV
 
-Masaüstü deneyimi yeni PixelTV kimliğiyle hazır: hesap merkezi, kategori öncelikli katalog, anlık arama, dizi bölümleri ve VLC destekli oynatıcı. Windows sürümü **0.6.0** olarak yayımlandı; oynatma için bilgisayarda VLC (VideoLAN) kurulu olmalıdır.
+Masaüstü deneyimi yeni PixelTV kimliğiyle hazır: hesap merkezi, kategori öncelikli katalog, anlık arama, dizi bölümleri ve VLC destekli oynatıcı. Windows sürümü **0.6.1** olarak yayımlandı; oynatma için bilgisayarda VLC (VideoLAN) kurulu olmalıdır.
 
 <p align="center">
   <a href="https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV-Setup.msi"><img src="https://img.shields.io/badge/%C4%B0ndir-PixelTV--Setup.msi-5CE9D0?style=for-the-badge&logo=windows&logoColor=04211D" alt="PixelTV-Setup.msi indir"></a>
@@ -80,9 +80,9 @@ Masaüstü deneyimi yeni PixelTV kimliğiyle hazır: hesap merkezi, kategori ön
 
 | Platform | Durum | Paket |
 | --- | --- | --- |
-| **Android TV** | 0.6.0 kararlı sürüm | [**PixelTV.apk**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) |
-| **Android telefon / tablet** | 0.6.0 kararlı sürüm — aynı APK | [**PixelTV.apk**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) |
-| **Windows** | 0.6.0 kararlı sürüm — VLC gerekli | [**PixelTV-Setup.msi**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV-Setup.msi) |
+| **Android TV** | 0.6.1 kararlı sürüm | [**PixelTV.apk**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) |
+| **Android telefon / tablet** | 0.6.1 kararlı sürüm — aynı APK | [**PixelTV.apk**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) |
+| **Windows** | 0.6.1 kararlı sürüm — VLC gerekli | [**PixelTV-Setup.msi**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV-Setup.msi) |
 
 ---
 
@@ -116,8 +116,8 @@ Kaynak HTTP kullanıyorsan uygulamanın uyarısını onaylaman gerekir; HTTPS ö
 Yeni sürüm çıktığında PixelTV'yi açman yeterlidir. Güncelleme yalnızca bu sayfadaki **Releases** kanalından gelir; sürüm etiketi, dosya adı, boyut, SHA-256 ve imza uyumu doğrulanır.
 
 - **0.4.1 kullanıcıları:** Uygulamayı aç; **Kim izliyor?** ekranındaki **Güncellemeyi indir ve kur** seçeneğini kullan ve TV'nin kurulum onayını ver. Hesap ve izleme geçmişin korunur.
-- **0.6.0 Android kullanıcıları:** Güncelleme seçeneği **Hesap Merkezi** ekranında görünür.
-- **Windows kullanıcıları:** Uygulama açılışta yeni sürümü denetler; bulursa MSI'ı indirir, SHA-256 ve imzalayan sertifikayı doğrular ve kurulumu başlatır.
+- **0.6.x Android kullanıcıları:** Güncelleme seçeneği **Hesap Merkezi** ekranında görünür.
+- **Windows kullanıcıları:** Uygulama açılışta yeni sürümü denetler; bulursa MSI'ı indirir, SHA-256 ve imzalayan sertifikayı doğrular ve kurulumu başlatır. **Windows 0.6.0 kullanıcıları** 0.6.0'daki güncelleme başlatma hatası nedeniyle 0.6.1'i bir kez elle kurmalıdır (sonrası otomatik).
 - TV yükleme izni isterse izni aç, uygulamaya dön ve tekrar dene.
 
 ---
@@ -145,7 +145,7 @@ Hayır. Uygulamayı kaldırmadan güncellediğinde hesaplar ve izleme geçmişi 
 <details>
 <summary><strong>Hangi cihazlar destekleniyor?</strong></summary>
 
-PixelTV 0.6.0 Android TV, Android telefon ve tabletlerde aynı APK ile çalışır (Android 6.0 ve üzeri). Windows masaüstünde de kullanılabilir; Windows'ta video oynatma için VLC (VideoLAN) kurulu olmalıdır.
+PixelTV 0.6.1 Android TV, Android telefon ve tabletlerde aynı APK ile çalışır (Android 6.0 ve üzeri). Windows masaüstünde de kullanılabilir; Windows'ta video oynatma için VLC (VideoLAN) kurulu olmalıdır.
 </details>
 
 <details>
