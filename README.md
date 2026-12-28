@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="assets/cover.png" alt="PixelTV — IPTV oynatıcısı" width="860">
+  <img src="assets/cover.png" alt="PixelTV — IPTV oynatıcısı" width="880">
 </p>
 
+<h1 align="center">PixelTV</h1>
+
 <p align="center">
-  <strong>Çok platformlu IPTV oynatıcısı.</strong> Kendi Xtream hesabınla canlı TV, film ve dizi izle.<br>
-  PixelTV yalnızca bir oynatıcıdır; yayın veya abonelik sağlamaz.
+  <strong>Çok platformlu IPTV oynatıcısı.</strong><br>
+  Kendi Xtream hesabınla canlı TV, film ve dizilerini tek, şık ve hızlı bir uygulamada izle.
 </p>
 
 <p align="center">
@@ -13,77 +15,98 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android%20TV-0.4.1-101728?style=flat-square" alt="Android TV 0.4.1">
-  <img src="https://img.shields.io/badge/Telefon%20%2F%20Tablet-0.6.0%20geli%C5%9Ftirmede-101728?style=flat-square" alt="Telefon / Tablet 0.6.0 geliştirmede">
-  <img src="https://img.shields.io/badge/Windows%20(MSI)-Faz%203-101728?style=flat-square" alt="Windows MSI Faz 3">
+  <img src="https://img.shields.io/badge/Android%20TV-0.4.1%20yay%C4%B1nda-101728?style=flat-square" alt="Android TV 0.4.1">
+  <img src="https://img.shields.io/badge/Windows-geli%C5%9Ftirme%20%C3%B6nizlemesi-101728?style=flat-square" alt="Windows geliştirme önizlemesi">
+  <img src="https://img.shields.io/badge/Telefon%20%2F%20Tablet-yak%C4%B1nda-101728?style=flat-square" alt="Telefon / Tablet yakında">
 </p>
 
 ---
 
-## İndir
+## PixelTV ile tanışın
 
-| Platform | Durum | Dosya |
+PixelTV, Xtream hesabındaki içerikleri modern ve sade bir arayüzde izlemeni sağlayan bağımsız bir oynatıcıdır. Karmaşık menüler, reklamlar veya gereksiz ayarlarla uğraşmazsın: hesabını bağlar, kategorini seçer ve izlemeye başlarsın.
+
+> **Yalnızca oynatıcı.** PixelTV herhangi bir yayın, kanal veya abonelik sağlamaz. Yalnızca kendi Xtream hesabınla çalışır ve hiçbir yayın sağlayıcısıyla bağlantılı değildir.
+
+---
+
+## Öne çıkan özellikler
+
+- **Kendi hesabın, kendi kütüphanen:** Xtream hesabını ekle; canlı TV, filmler ve diziler kategorileriyle düzenli bir katalogda karşına gelsin.
+- **Kategori öncelikli keşif:** Kategorileri ve içerik sayılarını tek bakışta gör; canlı TV, filmler ve diziler arasında saniyeler içinde geç.
+- **Tüm katalogda anlık arama:** Türkçe karakterleri önemseyen, önek öncelikli akıllı arama ile aradığın kanalı, filmi veya diziyi hemen bul.
+- **İzlemeye devam et:** Yarım bıraktığın film ve dizilere kaldığın yerden, ilerleme çubuğuyla birlikte dön.
+- **Dizi ekranı:** Sezon sekmeleriyle bölümlere ulaş; küçük resimli bölüm kartlarıyla izlemeye devam et.
+- **Canlı yayında hızlı geçiş:** Aynı kategori içindeki kanallar arasında CH+/CH− ile dolaş.
+- **Birden çok hesap:** Her hesabın kendi kataloğu ve izleme geçmişi olur; dilediğin an hesap değiştir.
+- **Uygulama içi güvenli güncelleme:** Yeni sürümler uygulamanın içinden indirilir; imza ve dosya bütünlüğü doğrulanır (Android TV).
+- **Cihazında şifreli hesaplar:** Hesap bilgileri cihazın güvenli deposunda şifrelenerek saklanır; PixelTV sunucusuna gönderilmez.
+
+---
+
+## Windows'ta PixelTV — geliştirme önizlemesi
+
+Masaüstü deneyimi yeni PixelTV kimliğiyle yeniden hayat buluyor: hesap merkezi, kategori öncelikli katalog, anlık arama, dizi bölümleri ve VLC destekli oynatıcı. Windows sürümü geliştirme aşamasındadır; imzalı `PixelTV-Setup.msi` paketi hazır olduğunda Releases sayfasında yayımlanacaktır.
+
+<p align="center">
+  <img src="assets/screenshots/01-hesaplar.png" alt="PixelTV hesap merkezi" width="420">
+  <img src="assets/screenshots/02-canli-tv.png" alt="PixelTV Canlı TV kataloğu" width="420">
+  <br>
+  <sub>Hesap merkezi ve Canlı TV kataloğu</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/03-canli-oynatici.png" alt="PixelTV canlı yayın oynatıcısı" width="420">
+  <img src="assets/screenshots/05-film-oynatici.png" alt="PixelTV film oynatıcısı" width="420">
+  <br>
+  <sub>Canlı yayın ve film oynatıcısı</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/07-arama.png" alt="PixelTV katalog araması" width="420">
+  <img src="assets/screenshots/08-dizi.png" alt="PixelTV dizi ekranı" width="420">
+  <br>
+  <sub>Katalog araması ve dizi bölümleri</sub>
+</p>
+
+---
+
+## Platformlar
+
+| Platform | Durum | Paket |
 | --- | --- | --- |
-| **Android TV** | 0.4.1 kararlı sürüm (`android-5`) | [**PixelTV.apk indir**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) |
-| Android telefon / tablet | 0.6.0 geliştirmede — aynı APK | Henüz yayınlanmadı |
-| Windows masaüstü | Faz 3 planlı | `PixelTV-Setup.msi` hazır olduğunda Releases'a eklenecek |
-
-**Doğrudan indirme:** [https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk)
-
-Tüm sürümler ve varlıklar [Releases](https://github.com/SaintPixelW/PixelTV/releases) sayfasındadır. Yayınlanan APK üretim imza anahtarıyla imzalanır; aynı anahtar sonraki sürümlerde de kullanılır, böylece uygulama kaldırılmadan güncellenebilir.
+| **Android TV** | 0.4.1 kararlı sürüm | [**PixelTV.apk**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) |
+| **Windows** | Geliştirme önizlemesi | `PixelTV-Setup.msi` (imzalı, yakında) |
+| **Android telefon / tablet** | Yakında — PixelTV 0.6.0 | Android TV ile aynı APK |
 
 ---
 
-## Öne çıkanlar
-
-- **Kendi hesabınla çalışır:** Xtream hesabını ekle; canlı TV, film ve dizilerini kategori öncelikli katalogda gör.
-- **Android TV için kumanda odağı:** Her öğede belirgin odak çerçevesi; kumandayla hızlı gezinme.
-- **Canlı yayında CH+ / CH−:** Aynı kategorideki kanallar arasında kumandayla geç.
-- **İzlemeye devam et:** Film ve dizilere kaldığın yerden dön.
-- **Birden çok hesap:** Hesap başına ayrı katalog ve izleme geçmişi.
-- **Uygulama içi güncelleme:** Yeni sürüm çıktığında APK'yı USB'ye kopyalamadan, imza ve SHA-256 doğrulamasıyla güncelle.
-- **Yalnızca oynatıcı:** Yayın, kanal veya abonelik sağlamaz; hiçbir yayın sağlayıcısıyla bağlantılı değildir.
-
-### Yolda: 0.6.0
-
-- Telefon ve tablet desteği: Android TV ile **aynı APK**; uyarlanabilir ikon, dokunmatik dostu düzen ve döndürmeye dayanıklı tam ekran oynatıcı.
-- Yenilenen PixelTV kimliği ve arayüzü: hesap merkezi, iki sütunlu giriş, öne çıkanlar kartı, “İzlemeye devam et” şeridi, tüm katalogda anlık arama ve dizi bölüm ekranı.
-- Yeni marka görselleri ve yazı tipleri (Space Grotesk + Manrope).
-- Bu sürüm henüz yayınlanmadı; imzalanıp cihazlarda doğrulandıktan sonra Releases'a `android-7` etiketiyle eklenecek.
-
----
-
-## Kurulum (Android TV)
+## İndir ve kur (Android TV)
 
 1. [**PixelTV.apk**](https://github.com/SaintPixelW/PixelTV/releases/latest/download/PixelTV.apk) dosyasını indir ve bir USB belleğe kopyala.
-2. USB belleği TV'ye tak; dosya yöneticinden APK'yı aç ve kurulumu onayla.
+2. USB belleği TV'ye tak; dosya yöneticisinden APK'yı aç ve kurulumu onayla.
 3. PixelTV'yi aç, **Hesap Ekle** ekranında Xtream sunucu bilgilerini gir.
 4. Kaynak HTTP kullanıyorsa uygulamanın uyarısını onayla; HTTPS önerilir.
 
-Android telefon ve tablet desteği 0.6.0 ile gelecek; aynı APK kullanılacak.
+Yayınlanan APK'lar üretim imza anahtarıyla imzalanır; sonraki sürümlerde aynı anahtar kullanılır, böylece uygulama kaldırılmadan güncellenebilir.
 
 ---
 
 ## Güncellemeler
 
-Yeni sürüm yayınlandığında PixelTV'yi açman yeterlidir. Güncelleme yalnızca bu depodaki ([`SaintPixelW/PixelTV`](https://github.com/SaintPixelW/PixelTV)) imzalı Releases kanalından gelir; boyut, SHA-256, paket adı, sürüm ve imza uyumu doğrulanır.
+Yeni sürüm çıktığında PixelTV'yi açman yeterlidir. Güncelleme yalnızca bu sayfadaki **Releases** kanalından gelir; sürüm etiketi, dosya adı, boyut, SHA-256 ve imza uyumu doğrulanır.
 
-- **0.4.1 kullanıcıları:** Uygulamayı aç; **Kim izliyor?** ekranındaki **Güncellemeyi indir ve kur** seçeneğini kullan, TV'nin kurulum onayını ver. Mevcut hesap ve izleme geçmişin korunur.
-- **0.5.0+ kullanıcıları:** Güncelleme seçeneği **Hesap Merkezi / Hesaplar** ekranında görünür.
-- TV, PixelTV'ye yükleme izni vermeni isterse izni aç, uygulamaya dön ve tekrar dene. Eski bir test sürümünden geçerken TV kuruluma izin vermeyebilir; eski uygulamayı kaldırman gerekirse önce hesap bilgilerini not et (kaldırma yerel izleme geçmişini siler).
-
-**Yayın sözleşmesi:** En güncel kararlı sürüm her zaman `android-<versionCode>` etiketiyle ve tam olarak `PixelTV.apk` adlı varlıkla yayımlanır. Windows MSI'ı ve varsa `release.json` aynı sürüme ek varlık olarak eklenir.
-
-**0.4.1 uyumluluk aynası:** Kurulu 0.4.1 istemcileri sabit `SaintPixelW/PixelTV-Update` güncelleme adresini kullanır ve HTTP yönlendirmelerini takip etmez. Bu nedenle her kararlı sürüm aynı `android-<versionCode>` etiketi ve `PixelTV.apk` dosyasıyla [uyumluluk aynasına](https://github.com/SaintPixelW/PixelTV-Update) da kopyalanır; bu ayna depo silinmemelidir.
+- **0.4.1 kullanıcıları:** Uygulamayı aç; **Kim izliyor?** ekranındaki **Güncellemeyi indir ve kur** seçeneğini kullan ve TV'nin kurulum onayını ver. Hesap ve izleme geçmişin korunur.
+- **Yeni sürümler:** Güncelleme seçeneği **Hesap Merkezi** ekranında görünür.
+- TV yükleme izni isterse izni aç, uygulamaya dön ve tekrar dene.
 
 ---
 
-## Güvenlik ve kaynak kodu
+## Yakında
 
-- Dağıtılan APK'lar **üretim imza anahtarıyla imzalanır**; GitHub Releases her varlık için SHA-256 özeti gösterir. Doğrulanmamış üçüncü taraf APK'ları kurmayın.
-- Kaynak kod özel [**SaintPixelW/PixelTV-Kaynak-Kod**](https://github.com/SaintPixelW/PixelTV-Kaynak-Kod) deposunda tutulur. Bu açık depoda yalnızca tanıtım/yasal metinler, görseller, sürüm notları ve imzalı dağıtım dosyaları bulunur; **kaynak kod yoktur**.
-- Xtream hesap bilgileri Android Keystore ile şifrelenerek yalnızca cihazda saklanır; PixelTV sunucusuna kullanıcı verisi gönderilmez.
-- Güvenlik açığı bildirimi için lütfen [Issues](https://github.com/SaintPixelW/PixelTV/issues) üzerinden özel bilgi paylaşmadan kısa bir bildirim bırakın.
+- **PixelTV 0.6.0:** Yenilenen PixelTV görünümü, hesap merkezi, gelişmiş katalog ve arama, telefon/tablet desteği (aynı APK).
+- **Windows:** VLC destekli masaüstü uygulaması ve imzalı `PixelTV-Setup.msi` paketi.
+- **Otomatik güncelleme:** Windows'ta güvenli, sistem onaylı sürüm yükseltmeleri.
 
 ---
 
@@ -110,14 +133,20 @@ Hayır. Uygulamayı kaldırmadan güncellediğinde hesaplar ve izleme geçmişi 
 <details>
 <summary><strong>Hangi cihazlar destekleniyor?</strong></summary>
 
-Kararlı 0.4.1 Android TV içindir. 0.6.0 ile Android telefon ve tabletlerde aynı APK kullanılabilir. Windows masaüstü sürümü ve MSI paketi Faz 3'te planlanıyor.
+Kararlı 0.4.1 Android TV içindir. PixelTV 0.6.0 ile Android telefon ve tabletlerde aynı APK kullanılabilecek. Windows masaüstü uygulaması geliştirme aşamasındadır.
+</details>
+
+<details>
+<summary><strong>Hesap bilgilerim nerede saklanıyor?</strong></summary>
+
+Xtream hesap bilgileri cihazın güvenli şifreli deposunda tutulur; PixelTV sunucusuna gönderilmez. Katalog ve izleme geçmişi cihazında, hesap başına ayrı saklanır.
 </details>
 
 ---
 
 ## Yasal uyarı
 
-PixelTV yalnızca bir oynatıcıdır. Herhangi bir yayın, içerik veya abonelik sağlamaz; hiçbir yayın sağlayıcısıyla bağlantılı veya onlar tarafından destekleniyor değildir. Uygulamayı yalnızca kullanma hakkına sahip olduğunuz hesaplar ve içeriklerle kullanın; içeriğin telif ve yayın haklarından kullanıcı sorumludur.
+PixelTV yalnızca bir oynatıcıdır. Herhangi bir yayın, içerik veya abonelik sağlamaz; hiçbir yayın sağlayıcısıyla bağlantılı veya onlar tarafından destekleniyor değildir. Uygulamayı yalnızca kullanma hakkına sahip olduğun hesaplar ve içeriklerle kullan; içeriğin telif ve yayın haklarından kullanıcı sorumludur. PixelTV adı, piksel oynat işareti ve arayüz tasarımı bu projeye özgüdür.
 
 Ayrıntılar: [Yasal uyarı](LEGAL.md) · [Lisans](LICENSE.md) · [Üçüncü taraf bildirimleri](THIRD_PARTY_NOTICES.md)
 
