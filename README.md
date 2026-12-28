@@ -74,6 +74,8 @@ Yeni sürüm yayınlandığında PixelTV'yi açman yeterlidir. Güncelleme yaln�
 
 **Yayın sözleşmesi:** En güncel kararlı sürüm her zaman `android-<versionCode>` etiketiyle ve tam olarak `PixelTV.apk` adlı varlıkla yayımlanır. Windows MSI'ı ve varsa `release.json` aynı sürüme ek varlık olarak eklenir.
 
+**0.4.1 uyumluluk aynası:** Kurulu 0.4.1 istemcileri sabit `SaintPixelW/PixelTV-Update` güncelleme adresini kullanır ve HTTP yönlendirmelerini takip etmez. Bu nedenle her kararlı sürüm aynı `android-<versionCode>` etiketi ve `PixelTV.apk` dosyasıyla [uyumluluk aynasına](https://github.com/SaintPixelW/PixelTV-Update) da kopyalanır; bu ayna depo silinmemelidir.
+
 ---
 
 ## Güvenlik ve kaynak kodu
