@@ -1,5 +1,13 @@
 # Sürüm notları
 
+## 0.7.2 — Kaldığın yerden izleme sorusu ve oynatıcı düzeltmeleri (2 Ocak 2027)
+
+- Kararlı dağıtım: `android-11` (`versionCode=11`), dosyalar: `PixelTV.apk` (3.106.359 bayt), `PixelTV-Setup.msi` (70.500.352 bayt), `release.json`.
+- **Kaldığın yerden izleme sorusu:** Kayıtlı ilerlemesi olan film ve diziler açılırken "Kaldığın yerden devam et", "Baştan oynat" ve "Vazgeç" seçenekleri sorulur (Android ve Windows). "Baştan oynat" kayıtlı konumu temizler ve yayını ilk kareden yeni bağlantıyla başlatır.
+- **Android oynatıcı:** Kaldığı yerden devam doğrudan kayıtlı konumdan hazırlanır; seçili ses parçası yoksa desteklenen ses parçası otomatik seçilir. Video arkada oynarken hatalı "Yayın oynatılamadı" ekranı gösterilmez; hata durumunda oynatma duraklatılır. Ses açılamıyorsa "Tekrar Dene", "Baştan oynat" ve "Sessiz devam et" seçenekleri sunulur.
+- Android APK SHA-256: `e686f18c0e752bcaf2fe0a3ee6ab99a9c35dea193574ae4c46772a51fbd27b2a`
+- Windows MSI SHA-256: `2c32c3f3c65ff65251ae4f27d48600d3e2c7f38fb50242cf3ee7c22ca4ffdefd`
+
 ## 0.7.1 — Oynatıcı ve ses düzeltmeleri (2 Ocak 2027)
 
 - Kararlı dağıtım: `android-10` (`versionCode=10`), dosyalar: `PixelTV.apk` (3.089.982 bayt), `PixelTV-Setup.msi` (70.488.064 bayt), `release.json`.
