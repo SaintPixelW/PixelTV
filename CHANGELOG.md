@@ -1,5 +1,14 @@
 # Sürüm notları
 
+## 0.7.3 — Film sesi için FFmpeg çözücü (2 Ocak 2027)
+
+- Kararlı dağıtım: `android-12` (`versionCode=12`), dosyalar: `PixelTV.apk` (10.334.074 bayt), `PixelTV-Setup.msi` (70.504.448 bayt), `release.json`.
+- **Film/VOD sesi düzeltildi:** Cihazın yerleşik çözücüsünün desteklemediği film sesleri artık FFmpeg ile yazılımsal olarak çözülüyor: AC-3, E-AC-3, DTS, DTS-HD, TrueHD/MLP, ALAC, FLAC, MP3, AAC, Opus, Vorbis ve PCM (Android 8.0 ve üzeri). Canlı TV'de platform çözücüleri kullanılmaya devam eder.
+- **Ses biçimi bilgisi:** Ses yine açılamazsa hata ekranında "Ses biçimi: AC-3" gibi desteklenmeyen biçim gösterilir.
+- **Media3 1.11.2:** ExoPlayer ve ilgili modüller güncellendi; FFmpeg çözücü `io.put:media3-ffmpeg-decoder:1.11.2+1` (Apache-2.0 / FFmpeg LGPL-2.1-or-later) eklendi; lisans bildirimleri güncellendi.
+- Android APK SHA-256: `6d32be32ed6ee9a3ea7ec6c39c8e04670447d9b1d70d80a4252009459bbe7bff`
+- Windows MSI SHA-256: `1248d8874bab7c3c8f3e820ef65617b43919bd6c9b9cec813006c476408c0d69`
+
 ## 0.7.2 — Kaldığın yerden izleme sorusu ve oynatıcı düzeltmeleri (2 Ocak 2027)
 
 - Kararlı dağıtım: `android-11` (`versionCode=11`), dosyalar: `PixelTV.apk` (3.106.359 bayt), `PixelTV-Setup.msi` (70.500.352 bayt), `release.json`.
