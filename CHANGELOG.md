@@ -1,5 +1,13 @@
 # Sürüm notları
 
+## 0.7.4 — Film oynatırken kapanma düzeltmesi (2 Ocak 2027)
+
+- Kararlı dağıtım: `android-13` (`versionCode=13`), dosyalar: `PixelTV.apk` (10.202.993 bayt), `PixelTV-Setup.msi` (70.500.352 bayt), `release.json`.
+- **Film oynatırken kapanma giderildi:** FFmpeg ses çözücüsündeki ARM assembly kod (özellikle 32-bit ARM TrueHD/MLP filtresi) bazı cihazlarda film bir süre oynadıktan sonra uygulamayı `SIGSEGV` ile kapatıyordu. ARM kütüphaneleri aynı LGPL kaynaktan saf C (`--disable-asm`) ile yeniden derlendi.
+- Film sesi desteği (AC-3, E-AC-3, DTS, DTS-HD, TrueHD/MLP, ALAC, FLAC, MP3, AAC, Opus, Vorbis, PCM), "Kaldığın yerden devam et / Baştan oynat" sorusu ve diğer 0.7.x düzeltmeleri korunuyor.
+- Android APK SHA-256: `bd9cac0cd2004d0e95bce6347937082084866c4affb9a946cc34fb0a2da153e7`
+- Windows MSI SHA-256: `49a27265db34109af9cd0e1650edc8d61cc086236cae2191439857178860f0d4`
+
 ## 0.7.3 — Film sesi için FFmpeg çözücü (2 Ocak 2027)
 
 - Kararlı dağıtım: `android-12` (`versionCode=12`), dosyalar: `PixelTV.apk` (10.334.074 bayt), `PixelTV-Setup.msi` (70.504.448 bayt), `release.json`.
