@@ -1,5 +1,14 @@
 # Sürüm notları
 
+## 0.7.1 — Oynatıcı ve ses düzeltmeleri (2 Ocak 2027)
+
+- Kararlı dağıtım: `android-10` (`versionCode=10`), dosyalar: `PixelTV.apk` (3.089.982 bayt), `PixelTV-Setup.msi` (70.488.064 bayt), `release.json`.
+- Android TV: Her oynatma oturumu kendi HTTP bağlantı havuzunu kullanır; film kapanınca bağlantılar anında iptal edilip havuz boşaltılır (tek bağlantılı Xtream hesaplarında takılı oturum riski azaltıldı).
+- Kaldığı yerden devam eden filmler önce akış başından hazırlanıp kaydedilen konuma atlar; ses parçası seçilmezse akış bir kez otomatik yeniden bağlanır, yoksa hata ekranı ve Tekrar dene gösterilir.
+- “Güncellenemedi” durumunda katalog bir kez otomatik tekrar denenir; oynatma sırasında arka plan yenilemesi yapılmaz.
+- Android APK SHA-256: `997063624e85536a6e00046e082cf211cfbbdb15c05b5168a29eb489e0de3fae`
+- Windows MSI SHA-256: `9d9040b34de73f50f913fcc39692d76942d1a2718ab6da5307f821c97c31908d`
+
 ## 0.7.0 — Türkçe / English ve Solana desteği (28 Aralık 2026)
 
 - Kararlı dağıtım: `android-9` (`versionCode=9`), dosyalar: `PixelTV.apk` (3.089.982 bayt), `PixelTV-Setup.msi` (70.488.064 bayt), `release.json`.
